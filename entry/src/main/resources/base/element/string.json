@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "汇率转换应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "汇率转换应用主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "汇率转换器"
+    },
+    {
+      "name": "app_name",
+      "value": "汇率转换器"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "获取实时汇率数据需要网络连接"
+    },
+    {
+      "name": "network_info_permission_reason",
+      "value": "检测网络状态，优化数据加载"
+    }
+  ]
+}
