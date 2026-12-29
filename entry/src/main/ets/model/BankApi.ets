@@ -135,8 +135,9 @@ export class BankApi {
 
   // 从API获取汇率数据
   private static async fetchExchangeRateData(): Promise<ExchangeRateApiResponse | null> {
+    let httpRequest: http.HttpRequest | undefined = undefined;
     try {
-      const httpRequest = http.createHttp();
+      httpRequest = http.createHttp();
       const response = await httpRequest.request(
         BankApi.EXCHANGE_API,
         {
@@ -169,6 +170,8 @@ export class BankApi {
     } catch (error) {
       console.error('获取汇率数据失败:', JSON.stringify(error));
       return null;
+    } finally {
+      httpRequest?.destroy();
     }
   }
 
